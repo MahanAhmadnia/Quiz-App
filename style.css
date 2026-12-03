@@ -14,10 +14,10 @@
 
 :root {
   /* Colors */
-  --color-primary: #635BDB;
-  --color-secondary: #EEEDFF;
-  --color-background: #1277ea;
-  --color-text: #202438;
+  --color-primary: #0348f7;
+  --color-secondary: #f9f9f9;
+  --color-hover: #013bcf;
+  --color-text: #000;
   --color-text-secondary: #777D90;
   --color-success: #16A36A;
   --color-error: #E05252;
@@ -28,7 +28,7 @@
   --font-size-base: 16px;
   --font-size-lg: 20px;
   --font-size-xl: 24px;
-  --font-size-2xl: 60px;
+  --font-size-2xl: 72px;
 
   /* Font Weights */
   --font-weight-regular: 400;
@@ -50,7 +50,7 @@
   --radius-lg: 20px;
 
   /* Shadows */
-  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 6px 6px #ddd;
 }
 
 
@@ -62,32 +62,44 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--color-background);
 }
 
 .container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: space-evenly;
+    min-height: 100vh;
 }
 
 .mainTitle {
-    background: white;
+    background: var(--color-secondary);
     font-size: var(--font-size-2xl);
     padding: 24px 36px;
     border-radius: var(--radius-md);
     margin: var(--spacing-8);
     font-weight: var(--font-weight-bold);
-    transform: rotate(6deg);
+    transform: rotate(10deg);
+    color: var(--color-primary);
 }
 
 .startBtn {
     padding: 12px 36px;
     border: none;
     border-radius: var(--radius-sm);
-    background: white;
+    background: var(--color-primary);
     font-weight: var(--font-weight-semibold);
     font-size: var(--font-size-lg);
-    margin-top: 60px;
+    margin: var(--spacing-8);
+    color: white;
+    /* transition: 60ms; */
+    text-decoration: none;
+}
+
+.startBtn:hover {
+    background-color: var(--color-hover);
+}
+.startBtn:active {
+    transform: translateY(3px);
+    box-shadow: 0px 3px 9px #ccc;
 }
